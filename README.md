@@ -1,4 +1,5 @@
 Driver Drowsiness Detection System
+
 A real-time driver drowsiness detection system built with Python, OpenCV and dlib. It watches the driver's face through a webcam, tracks the eyes, and plays an alarm when the eyes stay closed for too long.
 
 How it works
@@ -32,15 +33,18 @@ cd driver-drowsiness-detection
 2. Install dependencies
 bash
 pip install -r requirements.txt
+
 Tested on Windows with Python 3.13 and TensorFlow 2.20.0. dlib can be tricky to install on some Python versions; if the install fails, try Python 3.10 or 3.11.
 
 3. Download the facial landmark model
+
 The model file is about 95 MB, so it is not included in this repository.
 
 Download it from the official dlib site: http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
 Extract the .bz2 archive.
 Place shape_predictor_68_face_landmarks.dat in the same folder as drowsiness.py.
 Usage
+
 Run the script from the project folder:
 
 bash
@@ -60,4 +64,5 @@ Add head pose detection
 Build a simple GUI
 Log drowsiness events with timestamps
 Author
-Akshay Kumar GitHub: @akshaykumar
+
+Akshay Kumar GitHub: @akshaykumar17-git
