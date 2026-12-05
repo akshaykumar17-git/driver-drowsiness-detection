@@ -1,0 +1,8 @@
+opencv-python
+scipy
+imutils
+pygame
+dlib
+deepface
+tensorflow==2.20.0
+tf-keras>=2.20,<2.21
