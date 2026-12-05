@@ -1,4 +1,5 @@
 Driver Drowsiness Detection System
+![Demo](demo.gif)
 
 A real-time driver drowsiness detection system built with Python, OpenCV and dlib. It watches the driver's face through a webcam, tracks the eyes, and plays an alarm when the eyes stay closed for too long.
 
